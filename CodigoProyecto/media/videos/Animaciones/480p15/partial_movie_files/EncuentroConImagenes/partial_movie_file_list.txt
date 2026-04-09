@@ -1,0 +1,4 @@
+# This file is used internally by FFMPEG.
+file 'file:C:/Users/user/Downloads/ProyectoFisicaTeorica-main/ProyectoFisicaTeorica-main/CodigoProyecto/media/videos/Animaciones/480p15/partial_movie_files/EncuentroConImagenes/1584795214_1873248033_3340571327.mp4'
+file 'file:C:/Users/user/Downloads/ProyectoFisicaTeorica-main/ProyectoFisicaTeorica-main/CodigoProyecto/media/videos/Animaciones/480p15/partial_movie_files/EncuentroConImagenes/4072820271_4035648157_1708462889.mp4'
+file 'file:C:/Users/user/Downloads/ProyectoFisicaTeorica-main/ProyectoFisicaTeorica-main/CodigoProyecto/media/videos/Animaciones/480p15/partial_movie_files/EncuentroConImagenes/4072820271_2688965532_3608123582.mp4'
