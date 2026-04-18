@@ -3,7 +3,7 @@ from Resolucion import Resolucion
 
 class ProyectoPersecucion(Scene):
     def construct(self):
-        # Creamos un ValueTracker para el tiempo
+    
         reloj = ValueTracker(0)
         res = Resolucion()
 
@@ -12,25 +12,18 @@ class ProyectoPersecucion(Scene):
         vehiculo1 = res.getVehiculo1()
         vehiculo2 = res.getVehiculo2()
 
-        # Ejes de referencia
         ejes = NumberLine(x_range=[0, 380, 100], length=10).shift(DOWN * 2)
 
-        # Imagenes de los móviles
         carroA, carroB = self.imagenes()
 
-        # Flecha de distancia
         flecha = DoubleArrow(color=WHITE, stroke_width=1, tip_length=0.2)
 
-        # Posicionamiento inicial
         labelA, labelB = self.posicionesIniciales(carroA, carroB, ejes, vehiculo1, vehiculo2, reloj)
 
-        # Método de interacción (con distancia mínima de 10 m)
         self.interaccion(reloj, carroA, carroB, labelA, labelB, flecha, ejes, vehiculo1, vehiculo2)
 
-        # Agregamos todo a la escena
         self.add(ejes, carroA, carroB, labelA, labelB, flecha)
 
-        # Animación: el reloj corre hasta el tiempo máximo
         self.play(reloj.animate.set_value(tiempo), run_time=15, rate_func=linear)
         self.wait(2)
 
@@ -58,7 +51,6 @@ class ProyectoPersecucion(Scene):
     def interaccion(self, reloj, carroA, carroB, labelA, labelB,
                     flecha, ejes, vehiculo1, vehiculo2):
 
-        # Auto A nunca se acerca más de 10 m al Auto B
         carroA.add_updater(lambda m: m.move_to(
             ejes.n2p(min(
                 vehiculo1.getPosicionFinal(reloj.get_value()),
@@ -92,3 +84,4 @@ class ProyectoPersecucion(Scene):
                 return PINK
             else: 
                 return RED
+                return color
